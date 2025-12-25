@@ -55,3 +55,6 @@ app.listen(PORT, () => {
     console.error('WARNING: DATABASE_URL not set');
   }
 });
+
+// Export for Vercel
+module.exports = app;
